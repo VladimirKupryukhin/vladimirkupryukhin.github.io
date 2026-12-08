@@ -11,7 +11,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
         <img class="img-general" src="/images/motherboard.jpg"/>
       </AsciiBorder>
     </div>
-    <GenericMarkdownRender markdownfilesource="/markdown/projects/tfr-motherboard/tfrmb1.md" breaks="false"/>
+    <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/tfr-motherboard/tfrmb1.md" breaks="false"/>
     
     <div class="mobile-vertical">
       <AsciiBorder>
@@ -24,7 +24,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
     <!--GenericMarkdownRender markdownfilesource="/markdown/projects/tfr-motherboard/tfrmb2.md" breaks="false"/-->
   </div>
 </template>
-
+``
 
 <style scope>
 

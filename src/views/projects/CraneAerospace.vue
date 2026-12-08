@@ -6,7 +6,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
 <template>
   <div class="sw-text">
 
-    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane1.md" breaks="false"/>
+    <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/craneaerospace/crane1.md" breaks="false"/>
 
     <div class="master-center">
       <AsciiBorder>
@@ -19,7 +19,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
       </AsciiBorder>
     </div>
 
-    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane2.md" breaks="false"/>
+    <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/craneaerospace/crane2.md" breaks="false"/>
 
     <div class="mobile-vertical">
       <AsciiBorder>
@@ -30,7 +30,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
       </AsciiBorder>
     </div>
 
-    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane3.md" breaks="false"/>
+    <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/craneaerospace/crane3.md" breaks="false"/>
 
     <div class="master-center">
       <AsciiBorder>
@@ -38,7 +38,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
       </AsciiBorder>
     </div>
 
-    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane4.md" breaks="false"/>
+    <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/craneaerospace/crane4.md" breaks="false"/>
 
 
     

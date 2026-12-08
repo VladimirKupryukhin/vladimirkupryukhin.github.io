@@ -6,13 +6,13 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
 
 <template>
     <div class="sw-text">
-        <GenericMarkdownRender markdownfilesource="/markdown/projects/atxpsu/atxpsu.md" breaks="false"/>
+        <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/atxpsu/atxpsu.md" breaks="false"/>
         
         <AsciiBorder>
             <img class="img-general" src="/images/atxpsu_colorwires.png"/>
         </AsciiBorder>
 
-        <GenericMarkdownRender markdownfilesource="/markdown/projects/atxpsu/atxpsu2.md" breaks="false"/>
+        <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/atxpsu/atxpsu2.md" breaks="false"/>
 
         <div class="mobile-vertical">
             <AsciiBorder>
@@ -27,7 +27,7 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
             <img class="img-general" src="/images/atxpsu_chaos1.png"/>
         </AsciiBorder>
 
-        <GenericMarkdownRender markdownfilesource="/markdown/projects/atxpsu/atxpsu3.md" breaks="false"/>
+        <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/atxpsu/atxpsu3.md" breaks="false"/>
 
         <div class="mobile-vertical">
             <AsciiBorder>

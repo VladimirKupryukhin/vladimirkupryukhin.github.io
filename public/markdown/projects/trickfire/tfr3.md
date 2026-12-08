@@ -5,5 +5,3 @@ I enjoyed and learned from the project so much that there is a whole page dedica
 TrickFire "motherboard". Combining my skills of electrical engineering and software to create
 a full embedded system on a PCB that we made ourselves is super cool!<br/><br/>
 
-
-Check it out <a style="color: #42b6f5" href="tfrmotherboard">here!</a>
