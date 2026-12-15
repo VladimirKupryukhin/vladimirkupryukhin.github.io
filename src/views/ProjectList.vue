@@ -58,7 +58,7 @@ const projects: Project[] = [
         :to="project.route || '#'"
         class="project">
 
-        <AsciiBorder>
+        <AsciiBorder borderOnlyContent="false" class="project-card">
             <div class="project-card">
                 <div class="project-image">
                     <img :src="project.image" :alt="project.title" />

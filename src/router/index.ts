@@ -55,6 +55,13 @@ const router = createRouter({
       name: 'blog',
       component: () => import('../views/Blog.vue'),
     },
+        {
+      path: '/devwork',
+      name: 'devwork',
+      component: () => import('../views/Devwork.vue'),
+      children: [
+      ]
+    },
 
   ],
 })
@@ -109,6 +116,11 @@ export const terminalPathHierarchy =
       //   name: "blog",
       //   children: []
       // }
+      {
+        path: "/devwork",
+        name: "devwork",
+        children: []
+      }
     ]
   }
 
