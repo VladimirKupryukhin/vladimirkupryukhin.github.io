@@ -6,11 +6,8 @@ const myprops = defineProps<{
 }>()
 
 const FancyMD = defineAsyncComponent(() =>
-    // import(`../markdown/${myprops.src}.md`)
     import(`${myprops.src}`)
 )
-
-
 </script>
 
 <template>
