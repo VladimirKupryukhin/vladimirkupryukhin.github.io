@@ -18,7 +18,7 @@ if (myProps.borderOnlyContent == "true"){
 
     vertical_stretch_css.value = "auto%"
 
-    console.log("true")
+    // console.log("true")
 }
 
 
@@ -41,14 +41,20 @@ function calcBorder({ width, height }: { width: number, height: number}){
         width = rect.width
     }
 
-    console.log(width)
-    console.log(height)
+    // console.log(width)
+    // console.log(height)
 
     
     const dashWidthPx = bodyFontSize * 0.55
     const pipeHeightPx = bodyFontSize * 1.0 
+
+    // Bad code, but works
+    var offset = 0
+    if (bodyFontSize != 20){
+        offset = 0
+    }
     
-    const dashQuantity = Math.max(Math.floor(width / dashWidthPx) - 0, 0)
+    const dashQuantity = Math.max(Math.floor(width / dashWidthPx) - offset, 0)
     topBorder.value = "+" + '-'.repeat(dashQuantity) + "+"
     
 }

@@ -1,10 +1,17 @@
 <script setup lang="ts">
 import GenericMarkdownRender from "../components/GenericMarkdownRender.vue"
+import FancyMarkdownRender from "@/components/FancyMarkdownRender.vue";
 import AsciiBorder from "../components/AsciiBorder.vue"
 </script>
 
 <template>
     <div class="sw-text">
+
+        <FancyMarkdownRender src="../markdown/myfancymd.md"/>
+
+        <br/>
+        <br/>
+        <br/>
         Text
         
         <AsciiBorder borderOnlyContent="true">
