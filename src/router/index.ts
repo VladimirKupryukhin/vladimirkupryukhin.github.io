@@ -78,6 +78,11 @@ export const terminalPathHierarchy =
         name: "projects",
         children: [
           {
+            path: "/projects/atxpsu",
+            name: "atx_psu",
+            children: []
+          },
+          {
             path: "/projects/tfrmotherboard",
             name: "trickfire_motherboard",
             children: []
@@ -87,11 +92,7 @@ export const terminalPathHierarchy =
             name: "craneaerospace",
             children: []
           },
-          {
-            path: "/projects/atxpsu",
-            name: "atx_psu",
-            children: []
-          },
+
           {
             path: "/projects/tfr",
             name: "trickfire_robotics",
