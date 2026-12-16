@@ -8,14 +8,14 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
     <div class="sw-text">
         <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/atxpsu/atxpsu.md" breaks="false"/>
         
-        <AsciiBorder>
+        <AsciiBorder borderOnlyContent="false">
             <img class="img-general" src="/images/atxpsu_colorwires.png"/>
         </AsciiBorder>
 
         <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/atxpsu/atxpsu2.md" breaks="false"/>
 
         <div class="mobile-vertical">
-            <AsciiBorder>
+            <AsciiBorder borderOnlyContent="false">
                 <img class="img-general smaller-img" src="/images/atxpsu1_left.png"/>
             </AsciiBorder>
             <AsciiBorder>
@@ -23,22 +23,22 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
             </AsciiBorder>
         </div>
 
-        <AsciiBorder>
+        <AsciiBorder borderOnlyContent="true">
             <img class="img-general" src="/images/atxpsu_chaos1.png"/>
         </AsciiBorder>
 
         <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/atxpsu/atxpsu3.md" breaks="false"/>
 
         <div class="mobile-vertical">
-            <AsciiBorder>
+            <AsciiBorder borderOnlyContent="false">
                 <img class="img-general smaller-img" src="/images/atxpsu2_left.png"/>
             </AsciiBorder>
-            <AsciiBorder>
+            <AsciiBorder borderOnlyContent="false">
                 <img class="img-general smaller-img" src="/images/atxpsu2_right.png"/>
             </AsciiBorder>
         </div>
 
-        <AsciiBorder>
+        <AsciiBorder borderOnlyContent="true">
             <img class="img-general-small" src="/images/atxpsu_all.jpg"/>
         </AsciiBorder>
 

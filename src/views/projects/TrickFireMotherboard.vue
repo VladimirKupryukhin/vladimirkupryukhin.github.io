@@ -7,17 +7,17 @@ import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
 <template>
   <div class="sw-text">
     <div class="master-center">
-      <AsciiBorder>
+      <AsciiBorder borderOnlyContent="true">
         <img class="img-general" src="/images/motherboard.jpg"/>
       </AsciiBorder>
     </div>
     <GenericMarkdownRender markdownfilesource="/vladkupr.github.io/markdown/projects/tfr-motherboard/tfrmb1.md" breaks="false"/>
     
     <div class="mobile-vertical">
-      <AsciiBorder>
+      <AsciiBorder borderOnlyContent="false">
         <img class="img-general" src="/images/motherboard.gif"/>
       </AsciiBorder>
-      <AsciiBorder>
+      <AsciiBorder borderOnlyContent="false">
         <img class="img-general" src="/images/motherboard_motor_spin.gif"/>
       </AsciiBorder>
     </div>
