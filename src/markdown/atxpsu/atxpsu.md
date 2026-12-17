@@ -132,6 +132,8 @@ There are also a few simple LED with transistors connected to indicate if the de
     </AsciiBorder>
 </div>
 
+---
+
 ## CADing and 3D-printing the case
 
 I knew coming into the project that space would be tight, but it was really tight. It also did not help that my 3D printer, an old Ender 3, does not have the biggest printing bed thus limiting the maximum height/length/width of the case.
@@ -181,6 +183,8 @@ If I tried hard enough, I could push everything together. But I would definitely
 <br/><br/>
 
 But it did not take shoddy soldering jobs to knock the project to its knees. Turn on the enable switch did not do anything. No life. No power. Nothing. The power-good signal screamed that something was wrong, and I was not going to find the culprit in the mess above... 
+
+---
 
 ## Attempt 2
 
@@ -232,6 +236,8 @@ One thing I really want to share is during my ammeter tests. I grabbed a 100ohm 
         <img class="img-general" src="/images/atxpsu_highcurrent.png"/>
     </AsciiBorder>
 </div>
+
+---
 
 ## Wrapping up
 
