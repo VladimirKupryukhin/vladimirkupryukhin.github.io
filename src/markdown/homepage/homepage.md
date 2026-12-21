@@ -16,7 +16,7 @@ My main professional passions deal with <span style="color: #53B0CA">electrical 
 
 <br/><br/>
 
-Throughout my Computer Engineering degree at the <span style="color: #6C05FF">University of Washington Bothell</span>, 
+Throughout my Computer Engineering degree at the <span style="color: #cf75ff">University of Washington Bothell</span>, 
 I had the pleasure to be deeply involved with the robotics team there - <a style="color: #01FF00" target="_blank" href="https://trickfirerobotics.com/">TrickFire Robotics</a>. Coming into the club as a freshman and leaving as the president of the team gave me a prespective of the whole process of creation; from marketing to securing funding to the engineering itself.
 
 <br/><br/>
