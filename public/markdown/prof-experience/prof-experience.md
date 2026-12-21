@@ -13,12 +13,12 @@ Perhaps I could be a good match for you?
 ---
 
 ## Languages of Focus
-I focus my efforts code-on-hardware and code-in-testing.
+I focus my efforts in code-on-hardware and code-in-testing.
 * C
 * C++
 * C#
 * Python
-* And any other languages. Once you know one you know them all
+* And any other languages. Once you know one you know them all!
 ---
 ## Electrical Hardware
 * Logic Analyzers

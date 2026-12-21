@@ -1,106 +1,132 @@
 <script setup lang="ts">
-import { ref, onMounted, onUnmounted, nextTick, useTemplateRef } from 'vue'
+import { onMounted, onUnmounted, ref, useTemplateRef, nextTick } from "vue"
+import { useElementSize } from '@vueuse/core'
+import { vElementSize } from '@vueuse/components'
 
-const slotWrapper = useTemplateRef<HTMLElement>('slotWrapper')
+var myProps = defineProps<{
+    borderOnlyContent: String
+}>()
 
-const topborderText = ref('')
-const heightBorderText = ref('')
+const width_css = ref("inherit")
+const height_css = ref("inherit")
 
-function recalcBorder() {
-    if (!slotWrapper.value) return
+const vertical_stretch_css = ref("100%")
 
-    // Get body font size
-    const bodyFontSize = parseFloat(
-        getComputedStyle(document.body).fontSize
-    )
+if (myProps.borderOnlyContent == "true"){
+    width_css.value = "fit-content"
+    height_css.value = "fit-content"
 
-    // Calculate character dimensions relative to font size
-    const dashWidthPx = bodyFontSize * 0.54
-    const pipeHeightPx = bodyFontSize * 0.9
+    vertical_stretch_css.value = "auto%"
 
-    const rect = slotWrapper.value.getBoundingClientRect()
-
-    const dashQuantity = Math.floor(rect.width / dashWidthPx)
-    topborderText.value = "+" + '-'.repeat(dashQuantity) + "+"
-
-    const pipeQuantity = Math.floor(rect.height / pipeHeightPx)
-    heightBorderText.value = '|\n'.repeat(pipeQuantity)
+    // console.log("true")
 }
 
-onMounted(async () => {
-    await nextTick()
 
-    if (!slotWrapper.value) return
+const topBorder = ref("")
+const sideBorder = ref("")
 
-    const images = Array.from(
-        slotWrapper.value.querySelectorAll('img')
-    )
+const master_container_ref = useTemplateRef("master_container")
 
-    await Promise.all(
-        images.map(img => img.decode().catch(() => {}))
-    )
 
-    await new Promise(resolve => requestAnimationFrame(resolve))
+function calcBorder({ width, height }: { width: number, height: number}){
+    // Get body font-size from body tag. See main.css for body css definition
+    const bodyFontSize = parseFloat(getComputedStyle(document.body).fontSize)
 
-    recalcBorder()
-})
+    if (!master_container_ref.value) return
 
-onMounted(() => window.addEventListener('resize', recalcBorder))
-onUnmounted(() => window.removeEventListener('resize', recalcBorder))
+    const rect = master_container_ref.value.getBoundingClientRect()
+    
+
+    if (myProps.borderOnlyContent == "false"){
+        width = rect.width
+    }
+
+    // console.log(width)
+    // console.log(height)
+
+    
+    const dashWidthPx = bodyFontSize * 0.55
+    const pipeHeightPx = bodyFontSize * 1.0 
+
+    // Bad code, but works
+    var offset = 0
+    if (bodyFontSize != 20){
+        offset = 0
+    }
+    
+    const dashQuantity = Math.max(Math.floor(width / dashWidthPx) - offset, 0)
+    topBorder.value = "+" + '-'.repeat(dashQuantity) + "+"
+    
+}
 </script>
 
 
 <template>
-    <div class="ddebug-div-border master-container">
-        <div class="master-center">
-            <pre ref="topborder">{{ topborderText }}</pre>
+    <div ref="master_container" class="master-container vertical debug-div-borders" >
+        <div ref="top-line" class="debug-div-border-blues">
+            <pre>{{ topBorder }}</pre>
         </div>
 
-        <div ref="middle" class="horizontal-div master-center">
-            <div class="master-center side-middle-align">
-                <pre ref="leftvertical">{{ heightBorderText }}</pre>
+        <div ref="middle_container" class="horizontal debug-div-border-blues" >
+            <div ref="left-line" class="newline-remove vertical-line">
             </div>
-            <div ref="slotWrapper">
+            <div ref="content_container" v-element-size="calcBorder" class="debug-div-border-greens">
                 <slot></slot>
             </div>
-            <div class="master-center side-middle-align">
-                <pre  ref="rightvertical">{{ heightBorderText }}</pre>
+            <div ref="right-line" class="newline-remove vertical-line">
             </div>
         </div>
 
-        <div class="master-center">
-            <pre ref="bottomborder">{{ topborderText }}</pre>
+        <div ref="bottom_line">
+            <pre>{{ topBorder }}</pre>
         </div>
-
-
     </div>
 </template>
 
-
-
 <style scoped>
-.master-container {
-    /* display: inline-block; */
-    /* width: fit-content; */
-    /* height: fit-content; */
+
+.master-container{
+    display: flex;
+    /* height: inherit; */
+
+    height: v-bind(height_css);
+    width: v-bind(width_css);
+
 }
 
-.side-middle-align{
+.horizontal{
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    /* align-items: stretch; */
+    width: 100%;
+    height: v-bind(vertical_stretch_css)
+    /* flex: 1; */
+
+}
+
+.vertical{
+    display: flex;
+    flex-direction: column;
     align-items: center;
 }
 
-
-.horizontal-div
-{
-    align-items: center;
+pre{
+    margin: 0px;
 }
 
-pre {
-    margin: 0;
-    padding: 0;
+.newline-remove{
     line-height: 1;
-    font-family: monospace;
-    white-space: pre;
 }
+
+.vertical-line {
+    border-left: 2px solid #ffffff; /* Thickness, style, and color */
+    /* height: 200px;                  Required for the line to appear */
+    margin-left: 5px;
+    margin-right: 5px;
+    /* height: v-bind(width_css); */
+
+}
+
 
 </style>

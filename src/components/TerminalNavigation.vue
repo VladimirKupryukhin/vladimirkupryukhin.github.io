@@ -97,12 +97,12 @@ onMounted(async () =>{
 <template>
     <div class="div-vertical">
         <nav>
-            <CommandInput command="pwd"/>
-            <div class="overflow-div">
+            <CommandInput command="pwd" class="mobile-text"/>
+            <div class="overflow-div mobile-text">
                 <RouterLink v-for="item in pwdlist" ref="routerLinkPWDList" class="navbar-master sw-text nav-link" :to="item.path">/{{ item.name }}</RouterLink>
             </div>
-            <CommandInput command="ls"/>
-            <div class="overflow-div">
+            <CommandInput command="ls" class="mobile-text"/>
+            <div class="overflow-div mobile-text">
                 <RouterLink v-for="item in lsList" ref="routerLinkLSList" class="navbar-master sw-text ls-result nav-link" :to="item.path">📁{{ item.name }}</RouterLink>
             </div>
         </nav>
@@ -127,23 +127,31 @@ onMounted(async () =>{
 }
 
 .nav-link {
-    text-decoration: none;
+    /* text-decoration: none; */
     transition: color 0.15s ease;
 }
 
-.nav-link:hover {
-    color: #ffffff;
-    background-color: #333333;
-    cursor: pointer;
+@media (hover: hover){
+    .nav-link:hover {
+        color: #ffffff;
+        background-color: #333333;
+        cursor: pointer;
+    }
 }
+
 
 @media (max-width: 600px) {
     .nav-link {
         display: block;
-        text-decoration: none;
+        /* text-decoration: none; */
         transition: color 0.15s ease;
     }
+
+    .mobile-text{
+        font-size: larger;
+    }
 }
+
 
 
 

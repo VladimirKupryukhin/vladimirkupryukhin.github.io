@@ -1,45 +1,12 @@
 <script setup lang="ts">
 import AsciiBorder from "../../components/AsciiBorder.vue"
 import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
+import FancyMarkdownRender from "@/components/FancyMarkdownRender.vue";
 </script>
 
 <template>
   <div class="sw-text">
-
-    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane1.md" breaks="false"/>
-
-    <div class="master-center">
-      <AsciiBorder>
-        <img class="img-general" src="/images/craneaero_heatsync.png"/>
-      </AsciiBorder>
-    </div>
-    <div class="master-center">
-      <AsciiBorder>
-        <img class="img-general" src="/images/craneaero_allinstalled.jpg"/>
-      </AsciiBorder>
-    </div>
-
-    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane2.md" breaks="false"/>
-
-    <div class="mobile-vertical">
-      <AsciiBorder>
-        <img class="img-general-small" src="/images/craneaero_secondaryboardrender.png"/>
-      </AsciiBorder>
-      <AsciiBorder>
-        <img class="img-general-small" src="/images/craneaero_secondaryboardreal.jpg"/>
-      </AsciiBorder>
-    </div>
-
-    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane3.md" breaks="false"/>
-
-    <div class="master-center">
-      <AsciiBorder>
-        <img class="img-general" src="/images/craneaero_results.png"/>
-      </AsciiBorder>
-    </div>
-
-    <GenericMarkdownRender markdownfilesource="/markdown/projects/craneaerospace/crane4.md" breaks="false"/>
-
+    <FancyMarkdownRender src="../markdown/craneaerospace/cranemd.md"/>
 
     
   </div>

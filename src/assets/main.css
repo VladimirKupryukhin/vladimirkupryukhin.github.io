@@ -39,6 +39,14 @@ a,
   border: 2px solid red
 }
 
+.debug-div-border-blue {
+  border: 2px solid blue
+}
+
+.debug-div-border-green {
+  border: 2px solid green
+}
+
 .master-center{
   display: flex;
   justify-content: center;
@@ -72,7 +80,13 @@ a,
 html, body {
   margin: 0;
   padding: 0;
-  background-color: #111111;
+  background: linear-gradient(
+    135deg,
+    #111111 0%,
+    #262436 50%,
+    #111111 100%
+  );
+  background-attachment: fixed;
   min-height: 100vh;
   font-size: 20px;
 }

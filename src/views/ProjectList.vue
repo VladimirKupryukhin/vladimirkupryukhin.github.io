@@ -14,10 +14,10 @@ interface Project {
 const projects: Project[] = [
     {
         title: "Bench Power Supply from a Computer ATX PSU",
-        category: "PERSONAL",
+        category: "PERSONAL | 3D Printing",
         year: "2026",
         image: "images/atxpsu.jpg",
-        description: "A fun project using a leftover ATX PSU to act as an additional bench power supply",
+        description: "A fun project converting an old computer power supply unit into a bench power supply unit. Adding an additional power supply to my homelab is nice.",
         route: "/projects/atxpsu"
     },
     {
@@ -25,24 +25,24 @@ const projects: Project[] = [
         category: "ELECTRONICS | PCB",
         year: "2025",
         image: "images/motherboard.jpg",
-        description: "A board to host a bunch of motors for the robotics team",
+        description: "A PCB to supply power and control to stepper/servo motors while providing a control interface to the main computer over USB.",
         route: "/projects/tfrmotherboard"
     },
     {
         title: "Crane Aerospace Capstone",
-        category: "ELECTRONICS | PCB",
+        category: "ELECTRONICS | PCB | TESTING",
         year: "2024-2025",
         image: "images/craneaero_front.jpg",
-        description: "Capstone about air-burn-in certification feasbility",
+        description: "Degree project about exploring the feasbility of using heated air to stress test Crane Aerospace's products.",
         route: "/projects/craneaerospace"
     },
 
     {
-        title: "Robotics Projects",
-        category: "ROBOTICS",
+        title: "TrickFire Robotics Team",
+        category: "ROBOTICS | SOFTWARE | HARDWARE",
         year: "2021-2025",
         image: "images/trickfirerobot.jpg",
-        description: "Hardware and software development for robotics.",
+        description: "Joining as a college freshman, I developed software and hardware for the robotics team. Over time, my tenure rewarded me team presidency and software lead.",
         route: "/projects/tfr"
     }
 ];
@@ -58,7 +58,7 @@ const projects: Project[] = [
         :to="project.route || '#'"
         class="project">
 
-        <AsciiBorder>
+        <AsciiBorder borderOnlyContent="false" class="project-card">
             <div class="project-card">
                 <div class="project-image">
                     <img :src="project.image" :alt="project.title" />

@@ -1,0 +1,1 @@
+import{a as e,d as t,o as n,s as r,t as i}from"./index-Cd3F50t4.js";var a={class:`msaster-center sw-text`},o=r({__name:`ProfessionalExperience`,setup(r){return(r,o)=>(t(),e(`div`,a,[n(i,{markdownfilesource:`/vladkupr.github.io/markdown/prof-experience/prof-experience.md`,breaks:`false`})]))}});export{o as default};

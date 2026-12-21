@@ -1,8 +1,8 @@
-import { createRouter, createWebHistory } from 'vue-router'
+import { createRouter, createWebHistory, createWebHashHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
+  history: createWebHashHistory(import.meta.env.BASE_URL),
   routes: [
     {
       path: '/',
@@ -26,7 +26,7 @@ const router = createRouter({
     {
       path: '/projects/tfrmotherboard',
       name: 'trickfire_motherboard',
-      component: () => import('../views/projects/TrickFireMotherBoard.vue'),
+      component: () => import('../views/projects/TrickFireMotherboard.vue'),
     },
     {
       path: '/projects/atxpsu',
@@ -55,6 +55,13 @@ const router = createRouter({
       name: 'blog',
       component: () => import('../views/Blog.vue'),
     },
+        {
+      path: '/devwork',
+      name: 'devwork',
+      component: () => import('../views/Devwork.vue'),
+      children: [
+      ]
+    },
 
   ],
 })
@@ -71,6 +78,11 @@ export const terminalPathHierarchy =
         name: "projects",
         children: [
           {
+            path: "/projects/atxpsu",
+            name: "atx_psu",
+            children: []
+          },
+          {
             path: "/projects/tfrmotherboard",
             name: "trickfire_motherboard",
             children: []
@@ -80,11 +92,7 @@ export const terminalPathHierarchy =
             name: "craneaerospace",
             children: []
           },
-          {
-            path: "/projects/atxpsu",
-            name: "atx_psu",
-            children: []
-          },
+
           {
             path: "/projects/tfr",
             name: "trickfire_robotics",
@@ -109,6 +117,11 @@ export const terminalPathHierarchy =
       //   name: "blog",
       //   children: []
       // }
+      {
+        path: "/devwork",
+        name: "devwork",
+        children: []
+      }
     ]
   }
 

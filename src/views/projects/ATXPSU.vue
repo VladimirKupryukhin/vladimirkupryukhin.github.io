@@ -1,48 +1,15 @@
 <script setup lang="ts">
 import AsciiBorder from "../../components/AsciiBorder.vue"
 import GenericMarkdownRender from "@/components/GenericMarkdownRender.vue";
+import FancyMarkdownRender from "@/components/FancyMarkdownRender.vue";
 </script>
 
 
 <template>
     <div class="sw-text">
-        <GenericMarkdownRender markdownfilesource="/markdown/projects/atxpsu/atxpsu.md" breaks="false"/>
-        
-        <AsciiBorder>
-            <img class="img-general" src="/images/atxpsu_colorwires.png"/>
-        </AsciiBorder>
-
-        <GenericMarkdownRender markdownfilesource="/markdown/projects/atxpsu/atxpsu2.md" breaks="false"/>
-
-        <div class="mobile-vertical">
-            <AsciiBorder>
-                <img class="img-general smaller-img" src="/images/atxpsu1_left.png"/>
-            </AsciiBorder>
-            <AsciiBorder>
-                <img class="img-general smaller-img" src="/images/atxpsu1_right.png"/>
-            </AsciiBorder>
-        </div>
-
-        <AsciiBorder>
-            <img class="img-general" src="/images/atxpsu_chaos1.png"/>
-        </AsciiBorder>
-
-        <GenericMarkdownRender markdownfilesource="/markdown/projects/atxpsu/atxpsu3.md" breaks="false"/>
-
-        <div class="mobile-vertical">
-            <AsciiBorder>
-                <img class="img-general smaller-img" src="/images/atxpsu2_left.png"/>
-            </AsciiBorder>
-            <AsciiBorder>
-                <img class="img-general smaller-img" src="/images/atxpsu2_right.png"/>
-            </AsciiBorder>
-        </div>
-
-        <AsciiBorder>
-            <img class="img-general-small" src="/images/atxpsu_all.jpg"/>
-        </AsciiBorder>
-
+        <FancyMarkdownRender src="../markdown/atxpsu/atxpsu.md"/>
     </div>
+
 
 </template>
 
