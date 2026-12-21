@@ -1,1 +1,0 @@
-import{c as e,d as t,g as n,r,t as i,u as a}from"./index-nPyJVTVV.js";import"./AsciiBorder-C9GbC9K5.js";var o={class:`sw-text`},s=r(t({__name:`Stryker`,setup(t){return(t,r)=>(n(),e(`div`,o,[a(i,{src:`../markdown/stryker/stryker.md`})]))}}),[[`__scopeId`,`data-v-50bc052d`]]);export{s as default};

@@ -1,1 +1,0 @@
-import{c as e,d as t,g as n,r,t as i,u as a}from"./index-nPyJVTVV.js";import"./AsciiBorder-C9GbC9K5.js";var o={class:`sw-text`},s=r(t({__name:`ATXPSU`,setup(t){return(t,r)=>(n(),e(`div`,o,[a(i,{src:`../markdown/atxpsu/atxpsu.md`})]))}}),[[`__scopeId`,`data-v-41bda238`]]);export{s as default};

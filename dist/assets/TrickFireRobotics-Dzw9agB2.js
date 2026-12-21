@@ -1,0 +1,1 @@
+import{c as e,d as t,g as n,t as r,u as i}from"./index-CeZcOr8e.js";import"./AsciiBorder-BrvFvIYH.js";var a={class:`sw-text`},o=t({__name:`TrickFireRobotics`,setup(t){return(t,o)=>(n(),e(`div`,a,[i(r,{src:`../markdown/trickfirerobotics/tfr.md`})]))}});export{o as default};
