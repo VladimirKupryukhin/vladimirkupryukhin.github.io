@@ -1,0 +1,1 @@
+import{h as e,l as t,n,s as r,t as i,u as a}from"./index-DbDkJ8Aw.js";import"./AsciiBorder-DyhUtYpr.js";var o={class:`sw-text`},s=n(a({__name:`Stryker`,setup(n){return(n,a)=>(e(),r(`div`,o,[t(i,{src:`../markdown/stryker/stryker.md`})]))}}),[[`__scopeId`,`data-v-50bc052d`]]);export{s as default};

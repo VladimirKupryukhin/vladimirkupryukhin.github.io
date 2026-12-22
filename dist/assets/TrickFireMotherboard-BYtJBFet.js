@@ -1,0 +1,1 @@
+import{h as e,l as t,s as n,t as r,u as i}from"./index-DbDkJ8Aw.js";import"./AsciiBorder-DyhUtYpr.js";var a={class:`sw-text`},o=i({__name:`TrickFireMotherboard`,setup(i){return(i,o)=>(e(),n(`div`,a,[t(r,{src:`../markdown/tfr_motherboard/tfrmb.md`})]))}});export{o as default};
