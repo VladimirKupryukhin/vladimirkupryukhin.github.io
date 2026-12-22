@@ -29,7 +29,7 @@ This section explores some of the technical details that are required in order t
 
 ### Color Coding
 
-Before we can start cutting wires and soldering, we first have to Google what colored wires correlate to what function. Some wires are used to enable the device, others are the actual voltage output. Wikipedia a few different blogs reveal the following connections (after testing the wires to confirm):
+Before we can start cutting wires and soldering, we first have to Google what colored wires correlate to what function. Some wires are used to enable the device, others are the actual voltage output. Wikipedia and a few different blogs reveal the following connections (after testing the wires to confirm):
 
 <br/><br/>
 

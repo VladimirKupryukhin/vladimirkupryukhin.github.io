@@ -3,6 +3,7 @@ import { RouterLink, RouterView, useRoute, useRouter } from 'vue-router'
 import { ref, useTemplateRef, onMounted, reactive, watch } from "vue"
 import CommandInput from "./CommandInput.vue"
 import { terminalPathHierarchy } from "../router/index.ts"
+import type { RouteRecordNormalized } from 'vue-router';
 
 var route = useRoute()
 var router = useRouter()
@@ -11,9 +12,15 @@ const myitems = ref([
     "projects", "/", "/profexp/stryker"
 ])
 
-const pwdlist = ref([])
+interface RouteNode {
+    path: string;
+    name: string;
+    children?: RouteNode[]; // Optional so leaf nodes don't require it
+}
 
-const lsList = ref ([])
+const pwdlist = ref<RouteRecordNormalized[]>([])
+
+const lsList = ref<RouteNode[]>([])
 
 const itemRefs = useTemplateRef("routerLinkLSList")
 const pwdListRef = useTemplateRef("routerLinkPWDList")
@@ -29,6 +36,11 @@ function updatePWDandLS(){
     // console.log(allPaths)
 
     const currentPathObj = allPaths.find(item => item.path === route.path)
+
+    if(currentPathObj == undefined){
+        return
+    }
+
     // console.log(currentPathObj)
 
     var splitPath = currentPathObj.path.split("/")
@@ -47,16 +59,22 @@ function updatePWDandLS(){
     pwdlist.value = []
     var currentPath = "/"
     var currentPathObject = allPaths.find(item => item.path === splitPath[0])
-    // console.log(currentPathObject)
+    
+    if(currentPathObject == undefined){
+        return
+    }
+
     pwdlist.value.push(currentPathObject)
 
     for (let index = 1; index < splitPath.length; index++){
         currentPath += splitPath[index]
         var currentPathObject = allPaths.find(item => item.path === currentPath)
 
-        pwdlist.value.push(currentPathObject)
-
-        currentPath += "/"
+        if (currentPathObject){
+            pwdlist.value.push(currentPathObject)
+    
+            currentPath += "/"
+        }
 
     }
 
@@ -74,8 +92,10 @@ function updatePWDandLS(){
         reconstructedPath += splitPath[index]
         // console.log(reconstructedPath)
 
-        let what = currentRoot.children.find(item => item.path === reconstructedPath)
-        currentRoot = what
+        let mypath = currentRoot.children.find(item => item.path === reconstructedPath)
+        if (mypath){
+            currentRoot = mypath
+        }
         // console.log(currentRoot)
 
 
@@ -84,7 +104,10 @@ function updatePWDandLS(){
 
 
     for (let index = 0; index < currentRoot.children.length; index++){
-        lsList.value.push(currentRoot.children[index])
+        const myChild = currentRoot.children[index]
+        if(myChild){
+            lsList.value.push(myChild)
+        }
     }
 }
 

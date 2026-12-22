@@ -8,7 +8,6 @@ import markdown from 'unplugin-vue-markdown/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  // base: "/vladkupr.github.io/",
   plugins: [
     vue({
       include: [/\.vue$/, /\.md$/], // <-- allows Vue to compile Markdown files
