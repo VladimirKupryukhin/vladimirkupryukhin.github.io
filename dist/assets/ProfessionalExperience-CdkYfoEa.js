@@ -1,0 +1,1 @@
+import{d as e,g as t,s as n,t as r,u as i}from"./index-DP2zBQcV.js";var a={class:`msaster-center sw-text`},o=e({__name:`ProfessionalExperience`,setup(e){return(e,o)=>(t(),n(`div`,a,[i(r,{src:`../markdown/profexp/prof-exp.md`})]))}});export{o as default};
