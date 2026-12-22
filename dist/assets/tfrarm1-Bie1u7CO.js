@@ -1,1 +1,0 @@
-var e=`/images/tfrarm1.jpg`;export{e as t};

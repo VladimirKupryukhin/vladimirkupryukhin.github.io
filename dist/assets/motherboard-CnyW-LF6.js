@@ -1,1 +1,0 @@
-var e=`/images/motherboard.jpg`;export{e as t};
