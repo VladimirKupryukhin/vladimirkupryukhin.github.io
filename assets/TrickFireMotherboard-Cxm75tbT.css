@@ -1,0 +1,1 @@
+.image-style{object-fit:contain;max-width:40em;height:100%}.gif-style{object-fit:contain;max-width:20em;height:100%}.mobile-vertical{justify-content:center;display:flex}@media (width<=600px){.mobile-vertical{flex-direction:column;justify-content:center;align-items:center;display:flex}}

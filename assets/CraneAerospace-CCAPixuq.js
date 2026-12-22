@@ -1,0 +1,1 @@
+import{d as e,g as t,s as n,t as r,u as i}from"./index-Bh6xrIBT.js";import"./AsciiBorder-D0_Xg5dR.js";var a={class:`sw-text`},o=e({__name:`CraneAerospace`,setup(e){return(e,o)=>(t(),n(`div`,a,[i(r,{src:`../markdown/craneaerospace/cranemd.md`})]))}});export{o as default};
