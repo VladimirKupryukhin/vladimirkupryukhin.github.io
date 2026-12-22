@@ -50,13 +50,13 @@ const router = createRouter({
       name: 'stryker',
       component: () => import('../views/professional_exp/Stryker.vue'),
     },
-      {
-      path: '/devwork',
-      name: 'devwork',
-      component: () => import('../views/Devwork.vue'),
-      children: [
-      ]
-    },
+    //   {
+    //   path: '/devwork',
+    //   name: 'devwork',
+    //   component: () => import('../views/Devwork.vue'),
+    //   children: [
+    //   ]
+    // },
 
   ],
 })
@@ -107,11 +107,11 @@ export const terminalPathHierarchy =
           }
         ]
       },
-      {
-        path: "/devwork",
-        name: "devwork",
-        children: []
-      }
+      // {
+      //   path: "/devwork",
+      //   name: "devwork",
+      //   children: []
+      // }
     ]
   }
 
